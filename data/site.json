@@ -1,0 +1,144 @@
+{
+  "siteName": "Emirates Realty Group",
+  "tagline": "Dubai property, explained floor by floor.",
+  "bio": "Clear, sourced guides and free tools for buying, renting and investing in UAE property.",
+  "formEndpoint": "https://script.google.com/macros/s/AKfycbw8KXg6YkKqebMd7PskoLIUnjLKXo0d-HoVhY-dyaUOEkRvOOxstBXbNRuNij7s_d6f/exec",
+  "formEndpointNote": "Google Apps Script web app URL (ends in /exec). Every submission includes \"brand\": \"Emirates Realty Group\" so ERG leads can be told apart. Swap for ERG's own sheet or CRM webhook when ready. Leave empty to test.",
+  "whatsapp": {
+    "number": "971543738134",
+    "general": "Hi Emirates Realty Group, I'd like to know more about buying property in the UAE. (Ref: ERG-WEB)",
+    "project": "Hi Emirates Realty Group, please send me the price list, floor plans and payment plan for {project}. (Ref: ERG-{code})",
+    "tool": "Hi Emirates Realty Group, I used your {tool} and would like a second opinion on my numbers:\n{result}",
+    "guide": "Hi Emirates Realty Group, I downloaded the {guide} guide and have a question.",
+    "afterForm": "Hi Emirates Realty Group, I'm {name}. I just sent an enquiry on your website{projectPart}. Budget: {budget}. Timeline: {timeline}.",
+    "goldenVisa": "Hi Emirates Realty Group, I'd like help finding Golden Visa eligible property (AED 2M+). (Ref: ERG-GV)"
+  },
+  "nav": [
+    {
+      "label": "Off-plan",
+      "href": "index.html"
+    },
+    {
+      "label": "Projects",
+      "href": "projects.html"
+    },
+    {
+      "label": "Tools",
+      "href": "tools.html"
+    },
+    {
+      "label": "Golden Visa",
+      "href": "golden-visa.html"
+    },
+    {
+      "label": "Free guides",
+      "href": "guides.html"
+    },
+    {
+      "label": "FAQ",
+      "href": "faq.html"
+    }
+  ],
+  "navButton": {
+    "label": "Free project check",
+    "href": "index.html#project-check"
+  },
+  "social": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/emiratesrealty.group/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/emiratesrealty.group"
+    },
+    {
+      "label": "Threads",
+      "href": "https://www.threads.com/@emiratesrealty.group"
+    }
+  ],
+  "footerColumns": [
+    {
+      "title": "Explore",
+      "links": [
+        {
+          "label": "Off-plan, explained",
+          "href": "index.html#escrow"
+        },
+        {
+          "label": "Projects",
+          "href": "projects.html"
+        },
+        {
+          "label": "Golden Visa",
+          "href": "golden-visa.html"
+        },
+        {
+          "label": "Free guides",
+          "href": "guides.html"
+        },
+        {
+          "label": "FAQ & glossary",
+          "href": "faq.html"
+        }
+      ]
+    },
+    {
+      "title": "Tools",
+      "links": [
+        {
+          "label": "True-cost calculator",
+          "href": "tools.html#true-cost"
+        },
+        {
+          "label": "Payment plans",
+          "href": "tools.html#payment-plan"
+        },
+        {
+          "label": "Rental yield",
+          "href": "tools.html#rental-yield"
+        },
+        {
+          "label": "Mortgage",
+          "href": "tools.html#mortgage"
+        },
+        {
+          "label": "All tools",
+          "href": "tools.html"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Information on this website is general and educational. It is not legal, tax or financial advice, and nothing here is an offer or a promise of returns. Fees, laws and visa rules change, so confirm the current position with the Dubai Land Department, RERA, ICP/GDRFA, your bank or a UAE-qualified adviser before you commit. Figures are rounded examples. Project prices, plans and availability come from developer materials and change often.",
+  "budgets": [
+    "Under AED 1M",
+    "AED 1M – 2M",
+    "AED 2M – 5M",
+    "AED 5M+"
+  ],
+  "timelines": [
+    "In the next 3 months",
+    "3 – 6 months",
+    "6 – 12 months",
+    "Just researching"
+  ],
+  "countryCodes": [
+    "+971",
+    "+966",
+    "+974",
+    "+965",
+    "+973",
+    "+968",
+    "+44",
+    "+91",
+    "+92",
+    "+7",
+    "+1",
+    "+49",
+    "+33",
+    "+86",
+    "+20",
+    "+63"
+  ],
+  "siteUrl": "https://emiratesrealtygroup.com"
+}
